@@ -10,6 +10,7 @@ The repository currently provides upgrade scripts for the following version tran
 
 - [v7.1 to v7.2](./v7.1-to-v7.2/readme.md)
 - [v7.2 to v7.3](./v7.2-to-v7.3/readme.md)
+- [v7.3.2 to v7.3.3](./v7.3.2-to-v7.3.3/readme.md) (Data Standard v6.1 to v6.2)
 
 Each version upgrade directory contains:
 - Database migration instructions and scripts
